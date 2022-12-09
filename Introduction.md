@@ -1,0 +1,9 @@
+# Introduction
+
+I took an evening class to refresh my skills with CSS and HTML, plus learning a new skill, which is creating a website with mobile responsiveness with the use of Bootstrap, a CSS framework. On June 24, 2021, I deployed my first, unofficial, rookie version of my portfolio that showcased some of my take-home challenges. Here is the [link](https://chelleamon.github.io/index.html). I told my instructor, who was also my first Project Manager at Bitwise Industries during my apprenticeship, that I will publish my own portfolio soon once I learn Javascript as I have a lot of features I want to implement and I was just so hooked on coding. 
+
+Well, the six-month into my apprenticeship as a software developer, I went back to the site and I was surprised that I did not like the design I envisioned. The color palettes were no longer to my taste. I looked into the source code and like what one of the memes said, only God knows what the code is doing. 
+
+So I decided to start my portfolio website from scratch. One of the things I learned from my apprenticeship is to **plan before executing**. In the planning stage, I used Figma for the first time to create some design prototypes. I reached out to a UI/UX designer from another apprenticeship to teach me some basic uses and implementation. I believed I made 3 prototypes but none of them really stood out for me. I am a critique of my own design. 
+
+This portfolio would be my fourth prototype, but this time I liked the color palettes because of their natural blends, which reminded me of how the beauty fashion industry calls it a "no makeup" makeup palette. I also designed my portfolio with simplicity, yet showcases some complexity by adding minor animations, flex and grid displays, and interaction with a couple of APIs which I will create myself (an API for the contact us page has been started on a different project). 
